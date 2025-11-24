@@ -69,7 +69,7 @@ gem "tailwindcss-rails", "~> 4.4"
 
 gem "htmlbeautifier", "~> 1.4"
 
-gem "pagy", "~> 43.0.3"
+gem "pagy", "~> 43.1.4"
 
 gem "rubocop-rails", "~> 2.33"
 
