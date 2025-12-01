@@ -71,6 +71,6 @@ gem "htmlbeautifier", "~> 1.4"
 
 gem "pagy", "~> 43.0.3"
 
-gem "rubocop-rails", "~> 2.33"
+gem "rubocop-rails", "~> 2.34"
 
 gem "rubocop-capybara", "~> 2.22"
