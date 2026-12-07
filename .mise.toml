@@ -1,0 +1,7 @@
+[tools]
+ruby = "3.3.5"
+node = "20"  # LTS version recommended for Rails with tailwindcss
+
+[env]
+# Optional: Set Ruby gem home
+# BUNDLE_PATH = ".bundle"
